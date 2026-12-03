@@ -1,0 +1,6 @@
+{
+  "name": "Zarpas Estelares: Kato y Luna",
+  "description": "Videojuego de plataformas 3D inspirado en Crash Bandicoot sobre Kato y su hermana Luna recorriendo universos, recolectando estrellas y defendiendo su camino contra bolas de fuego y meteoros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
